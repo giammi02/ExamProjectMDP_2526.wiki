@@ -2,7 +2,6 @@ Il progetto parte dal pattern MVC presentato durante il corso, ma introduce alcu
 
 ## Struttura generale
 
-```text
 it.unicam.cs.mpgc.rpg122636
 ├── model
 │   ├── dialogues
