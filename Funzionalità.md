@@ -104,7 +104,7 @@ La versione corrente utilizza un solo slot di salvataggio e non presenta un menu
 | `Space` | Avanza il dialogo corrente |
 | Pulsante di salvataggio | Salva i progressi |
 
-## Funzionalità non incluse
+## 🙅‍♂️​ Funzionalità non incluse
 
 La versione consegnata non comprende:
 
