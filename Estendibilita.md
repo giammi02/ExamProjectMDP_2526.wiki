@@ -95,7 +95,7 @@ Un oggetto utilizzabile richiederebbe anche un comportamento associato e un coma
 
 ## Nuove condizioni ed effetti
 
-Il sistema delle interazioni è basato sulla composizione, una nuova `Interaction` è facilmente componibile facendo uso dell'`InteractionBuilder`
+Il sistema delle interazioni è basato sulla composizione, una nuova `Interaction` è facilmente componibile facendo uso dell'`InteractionBuilder`.
 
 Per introdurre una nuova condizione è sufficiente implementare `Condition`; per una nuova conseguenza si implementa `Effect`.
 
@@ -111,7 +111,7 @@ Le interazioni vengono attualmente registrate in `InteractionLibrary`.
 
 ## Nuove implementazioni per sistemi già esistenti
 
-Tutti i sistemi e state managers sono rappresentati con delle astrazioni, per cui è comunque sempre possibile estendere agevolmente i loro comportamenti. Se prediamo come esempio MovementSystem, in futuro potrebbe avere nuove implementazioni, con funzionalità diverse/nuove ad esempio:
+Tutti i sistemi e state managers sono rappresentati con delle astrazioni, per cui è comunque sempre possibile estendere agevolmente i loro comportamenti. Se prendiamo come esempio MovementSystem, in futuro potrebbe avere nuove implementazioni, con funzionalità diverse/nuove ad esempio:
 
 - movimento diagonale;
 - regole di collisione differenti per npc particolari.
