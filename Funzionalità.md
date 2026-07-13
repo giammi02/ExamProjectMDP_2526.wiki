@@ -18,7 +18,7 @@ Il sistema di movimento gestisce gli spostamenti del player, verificando:
 * la presenza di altre entità;
 * la direzione verso cui è orientato il personaggio.
 
-Quando viene scelta una direzione diversa da quella corrente, il primo comando orienta il personaggio; un comando successivo nella stessa direzione tenta il movimento.
+Quando viene scelta una direzione diversa da quella corrente, il primo comando orienta il personaggio, un comando successivo nella stessa direzione tenta il movimento.
 
 Le coordinate seguono la convenzione tipica delle interfacce grafiche:
 
@@ -50,14 +50,14 @@ Gli NPC sono entità interagibili. Nella attuale implementazioni ci sono due NPC
 
 ## 💬​ Dialoghi
 
-I dialoghi sono caricati da JSON e contengono un lista di battute. Ogni battuta è formata dall'id della speaker e dal testo di quella parte di dialogo.
+I dialoghi sono caricati da JSON e contengono un lista di battute. Ogni battuta è formata dall'id dello speaker e dal testo di quella parte di dialogo.
 
-Al momento della visualizzazione, il resolver del dialoghi:
+Al momento della visualizzazione, il resolver del dialogo:
 
 * cerca lo speaker tra le entità del mondo corrente;
 * recupera il suo nome runtime;
 * sostituisce placeholders come `{playerName}` e `{speakerName}` con i nomi delle entità;
-* produce una una battuta pronta per essere esposta nella GUI.
+* produce una battuta pronta per essere esposta nella GUI.
 
 Durante un dialogo il movimento del player è disabilitato. Le battute vengono avanzate con `Space`; dopo l'ultima battuta, una pressione successiva chiude il pannello.
 
