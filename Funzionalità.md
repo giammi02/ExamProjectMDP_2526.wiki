@@ -9,7 +9,7 @@ Il giocatore può esplorare i mondi presenti, al momento ne sono stati implement
 * il mondo esterno principale;
 * il negozio del mago. 
 
-I mondi sono organizzati su delle mappe bidimensionali, griglie rettangolari.
+I mondi sono organizzati su delle mappe bidimensionali (griglie rettangolari).
 
 Il sistema di movimento gestisce gli spostamenti del player, verificando:
 
