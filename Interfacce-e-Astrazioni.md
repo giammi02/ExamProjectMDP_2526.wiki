@@ -1,11 +1,11 @@
 Le interfacce del progetto definiscono contratti tra componenti con responsabilità differenti. Sono state introdotte principalmente quando:
 
 * può esistere più di un'implementazione dello stesso comportamento, anche in ottica futura;
-* è necessario separare la logica applicativa da un dettaglio tecnico;
+* è necessario separare la logica da un dettaglio tecnico;
 * una capacità deve essere condivisa da entità appartenenti a gerarchie differenti;
 * un componente di alto livello non deve dipendere direttamente da una classe concreta.
 
-Non è stata creata un'interfaccia per ogni classe. Mapper, renderer e DTO hanno attualmente una sola implementazione circoscritta: aggiungere un contratto anche per questi componenti avrebbe aumentato la complessità senza offrire un vantaggio concreto.
+Non è stata creata un'interfaccia per ogni classe. Ad esempio mapper, renderer e DTO hanno attualmente delle implementazioni circoscritte: aggiungere dei contratti anche per questi componenti avrebbe aumentato la complessità senza offrire un vantaggio concreto.
 
 ## Contratti applicativi
 
