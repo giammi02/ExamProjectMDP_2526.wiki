@@ -2,6 +2,7 @@ Il progetto parte dal pattern MVC presentato durante il corso, ma introduce alcu
 
 ## Struttura generale
 
+```text
 it.unicam.cs.mpgc.rpg122636
 ├── model
 │   ├── dialogues
@@ -26,6 +27,8 @@ it.unicam.cs.mpgc.rpg122636
 │   └── persistence
 ├── configuration
 └── utils
+
+```
 
 ## Model
 Il package `model` contiene la rappresentazione e le regole principali del gioco:
