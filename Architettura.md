@@ -57,7 +57,7 @@ Il package `view` contiene i componenti responsabili della rappresentazione graf
 * DialogueView aggiorna e controlla il pannello dei dialoghi;
 * SpriteCatalog carica e mantiene in cache gli sprite.
 
-##Application 
+## Application 
 
 Il layer `application` coordina le operazioni ad alto livello. `GameEngine` espone i casi d'uso del gameplay, come movimento, interazione e avanzamento dei dialoghi. La sua implementazione delega le regole specifiche a MovementSystem, InteractionSystem e DialogueLineResolver.
 Il modulo `application.save` coordina invece il salvataggio.
