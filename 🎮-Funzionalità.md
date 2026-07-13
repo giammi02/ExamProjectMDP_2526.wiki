@@ -1,5 +1,3 @@
-# 🎮 Funzionalità
-
 La versione attuale di **Cassandra's Village** propone una breve esperienza RPG: il giocatore può esplorare il mondo, parlare con i personaggi, seguire una semplice progressione narrativa, ricevere un oggetto e salvare la partita.
 
 Il contenuto è volutamente limitato. L'obiettivo del progetto è dimostrare il funzionamento coordinato dei diversi sistemi, più che realizzare un gioco esteso.
