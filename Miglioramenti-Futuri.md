@@ -13,7 +13,7 @@ Questo permette di comporre in modo tipizzato:
 * `Condition`;
 * `Effect`;
 * dialoghi;
-* oggetti;
+* items;
 * avanzamento della storia.
 
 La soluzione mantiene i comportamenti espliciti e facilmente verificabili nel codice, ma richiede una modifica e una nuova compilazione per aggiungere o modificare un'interazione.
