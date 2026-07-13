@@ -1,4 +1,4 @@
-Il progetto distingue è stato pensato e creato per essere il più possibile estendibile,
+Il progetto è stato pensato e creato per essere il più possibile estendibile.
 
 Si distinguono due tipi di estensione:
 
