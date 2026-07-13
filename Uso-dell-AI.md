@@ -1,5 +1,3 @@
-# 🤖 Uso dell'AI
-
 Durante lo sviluppo sono stati utilizzati **Gemini** e **ChatGPT** come strumenti di supporto allo studio, alla progettazione e alla revisione.
 
 L'AI non è stata utilizzata per generare autonomamente codice, ma come strumento di confronto e revisione.
