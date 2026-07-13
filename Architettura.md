@@ -67,9 +67,9 @@ Il modulo `application.save` coordina invece il salvataggio.
 Il package `bootstrap` costruisce lo stato iniziale della partita.
 Il processo può seguire due percorsi:
 
-* Configurazioni JSON ──→ nuova partita ──→ GameContext
-* Salvataggio JSON + configurazioni JSON   ──→ ripristino partita ──→ GameContext
-                              ↓
+* Configurazioni JSON → nuova partita → GameContext
+* Salvataggio JSON + configurazioni JSON   → ripristino partita → GameContext
+                              
                          
 
 L'implementazione `StandardGameBootstrapper` verifica la presenza di un salvataggio e decide quale percorso utilizzare.
