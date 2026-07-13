@@ -118,9 +118,9 @@ Tutti i sistemi e state managers sono rappresentati con delle astrazioni, per cu
 
 La nuova implementazione continuerebbe a operare sul contratto `WorldMap` e sui dati contenuti in `MovementCommand`.
 
-## Sistemi nuovi
+## Nuovi sistemi
 
-Si potrebbero potenzialmente aggiungere in modo abbastanza agevole nuovi sistemi, questo grazie alla forte modularità del progett, ad esempio un potenzialmente sistema di combattimento:
+Si potrebbero potenzialmente aggiungere in modo abbastanza agevole nuovi sistemi, questo grazie alla forte modularità del progetto, ad esempio un potenziale sistema di combattimento:
 
 La sua introduzione potrebbe utilizzare capability dedicate, ad esempio per rappresentare entità in grado di attaccare o ricevere danno, insieme a un `CombatSystem` responsabile delle regole.
 
