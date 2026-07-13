@@ -2,7 +2,7 @@ La versione attuale di **Cassandra's Village** propone una breve esperienza RPG:
 
 Il contenuto è volutamente limitato. L'obiettivo del progetto è dimostrare il funzionamento coordinato dei diversi sistemi, più che realizzare un gioco esteso.
 
-## Esplorazione e Movimento
+## 🏃​ Esplorazione e Movimento
 
 Il giocatore può esplorare i mondi presenti, al momento ne sono stati implementati due:
 
@@ -27,7 +27,7 @@ Le coordinate seguono la convenzione tipica delle interfacce grafiche:
 - `y` aumenta verso il basso;
 - le celle sono memorizzate come `grid[y][x]`.
 
-## Interazioni
+## 👥​ Interazioni
 
 Il giocatore può provare a interagire con le entità che si trova nella cella davanti a lui premendo `E`, le entità con cui è possibile interagire implementano l'interfaccia "Interactable", la quale mette a disposizione un insieme di interazioni.
 
@@ -40,15 +40,15 @@ Un'interazione può applicare più effetti in sequenza. Nella versione corrente 
 - avanzare lo stato della storia;
 - cambiare mondo.
 
-## Mappe e portali
+## 🗺️​ Mappe e portali
 
 I portali sono entità interagibili. La loro interazione trasferisce il player dal mondo corrente a una posizione prestabilita del mondo di destinazione.
 
-## NPC
+## 🙍‍♂️ NPC
 
 Gli NPC sono entità interagibili. Nella attuale implementazioni ci sono due NPC, un amico (Francesco) nel mondo esterno principale, e il mago del villaggio, all'interno del suo negozio. Entrambi gli NPC hanno delle interazioni disponibili, interagire con loro produrrà anche l'avanzamento della storia.
 
-## Dialoghi
+## 💬​ Dialoghi
 
 I dialoghi sono caricati da JSON e contengono un lista di battute. Ogni battuta è formata dall'id della speaker e dal testo di quella parte di dialogo.
 
@@ -61,7 +61,7 @@ Al momento della visualizzazione, il resolver del dialoghi:
 
 Durante un dialogo il movimento del player è disabilitato. Le battute vengono avanzate con `Space`; dopo l'ultima battuta, una pressione successiva chiude il pannello.
 
-## Inventario e oggetti
+## 🎒​ Inventario e oggetti
 
 Il player possiede un inventario a dimensione fissa, attualmente composto da dieci slot.
 
@@ -74,7 +74,7 @@ Durante la storia il mago consegna al player la Pietra di Nettuno. L'inventario 
 
 La versione corrente permette di visualizzare gli oggetti, ma non di selezionarli, utilizzarli, spostarli o eliminarli tramite GUI.
 
-## Salvataggio e caricamento
+## 💾​ Salvataggio e caricamento
 
 Il pulsante **Salva progressi** registra lo stato della partita in formato JSON.
 
@@ -91,7 +91,7 @@ All'avvio, se il file di salvataggio è presente, la partita viene caricata auto
 
 La versione corrente utilizza un solo slot di salvataggio e non presenta un menu per scegliere tra nuova partita e caricamento.
 
-## Comandi
+## 🕹️ Comandi
 
 | Comando | Azione |
 |---|---|
