@@ -11,7 +11,7 @@
 
 ## 📑 Indice della Wiki
 
-* 🎮 [[Funzionalità](🎮 Funzionalità)] 
+* 🎮 [[Funzionalità](Funzionalità)] 
 * 🏗️ [[Architettura](Architettura)]
 * 🧠 [[Responsabilità delle Classi](Responsabilita-delle-Classi)]
 * 🔌 [[Interfacce e Astrazioni](Interfacce-e-Astrazioni)]
